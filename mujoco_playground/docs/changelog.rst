@@ -5,6 +5,12 @@ MuJoCo Playground follows `MuJoCo's semantic versioning
 <https://github.com/google-deepmind/mujoco/blob/main/VERSIONING.md>`_
 (`SUPERMAJOR.MAJOR.MINOR_OR_PATCH`).
 
+Upcoming Version (not yet released)
+-----------------------------------
+
+- Fixed the SO-101 pick-cube deployment reporting a large joint velocity in the first observation after homing the real
+  robot, although the arm is at rest at the hover pose.
+
 Version 1.1.1 (December 16, 2026)
 ---------------------------------
 
