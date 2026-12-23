@@ -5,6 +5,13 @@ MuJoCo Playground follows `MuJoCo's semantic versioning
 <https://github.com/google-deepmind/mujoco/blob/main/VERSIONING.md>`_
 (`SUPERMAJOR.MAJOR.MINOR_OR_PATCH`).
 
+Upcoming Version (not yet released)
+-----------------------------------
+
+- Fixed ``csv_to_npz`` writing the base angular velocity to the free joint in the world frame instead of the base frame,
+  which gave wrong ``body_lin_vel_w`` and ``body_ang_vel_w`` for motions that roll or pitch the base. Regenerate
+  ``.npz`` files made with earlier versions.
+
 Version 1.1.1 (December 16, 2026)
 ---------------------------------
 
